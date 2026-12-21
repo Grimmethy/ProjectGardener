@@ -1,12 +1,17 @@
 # projectgardener: repo map
 
 <!-- wiki-index:start -->
+## Written about this repo
+
+- [[doc/agents/codebase-map]]
+
 ## Areas
 
 - [[doc/index/projectgardener-root|./]] -- 10 files
 - [[doc/index/projectgardener-topo-tnm-style-shape-topo-tnm-style-template|Topo_TNM_Style_Shape/Topo_TNM_Style_Template/]] -- 3 files
 - [[doc/index/projectgardener-topo-tnm-style-template-topo-tnm-style-template|Topo_TNM_Style_Template/Topo_TNM_Style_Template/]] -- 3 files
 - [[doc/index/projectgardener-data-shapes|data/shapes/]] -- 18 files
+- [[doc/index/projectgardener-docs-agents|docs/agents/]] -- 1 file
 
 ## Folders of binary or data files
 
